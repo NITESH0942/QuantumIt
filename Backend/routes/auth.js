@@ -31,6 +31,8 @@ router.post('/register', async (req, res) => {
     }
 
     // Create new user
+    // const hashedPassword = await bcrypt.hash(password, 10);
+    // password: hashedPassword
     const user = new User({
       name,
       dateOfBirth,
