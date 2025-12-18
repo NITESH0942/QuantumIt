@@ -28,6 +28,16 @@
 
    Backend will run on `http://localhost:5000`
 
+
+   *****tech*****
+
+  Node.js
+- Express.js
+- MongoDB (Mongoose)
+- JWT (jsonwebtoken)
+- bcryptjs (password hashing)
+- CORS
+
 ### Frontend Setup
 
 1.  frontend directory:
@@ -41,4 +51,31 @@
    npm start
 
    Frontend will run on `http://localhost:3000`
+
+******Info Frontend*******
+
+Setup
+
+
+=> Features
+
+- Login Page: Modern design matching the provided mockup
+- Registration Page: User registration with Name, Date of Birth, Email, and Password
+- Protected Data Table: User management table accessible only after login
+- LocalStorage: User data and JWT token stored in browser localStorage
+- Route Protection: Automatic redirect to login if not authenticated
+
+=> Pages
+
+- `/login` - Login page
+- `/register` - Registration page
+- `/dashboard` - Protected data table page (requires authentication)
+
+=> Technologies Used
+
+- React.js
+- React Router DOM
+- Axios (HTTP client)
+- CSS3 (Custom styling)
+
 
